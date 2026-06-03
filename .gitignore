@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+*.log
+fluxo_entradas.csv
+estado_tracker.json
+capturas_entradas/
+yolov8*.pt
+yolov8*_openvino_model/
+build/
+dist/
+installer/
+*.spec.bak
+video.mp4

@@ -1,0 +1,107 @@
+{
+  "app": {
+    "show_preview": false,
+    "auto_start_counter": true,
+    "start_minimized_to_tray": true,
+    "auto_restart_counter": true,
+    "restart_delay_seconds": 10,
+    "max_restart_attempts": 5
+  },
+  "rtsp_url": "rtsp://usuario:senha@IP:Porta",
+  "model_path": "yolov8n.pt",
+  "model_imgsz": 416,
+  "torch_threads": 4,
+  "torch_interop_threads": 1,
+  "confidence_threshold": 0.7,
+  "person_class_id": 0,
+  "detection_roi_crop": {
+    "enabled": true,
+    "mode": "manual",
+    "margin": 100,
+    "rect": [
+      907,
+      295,
+      1851,
+      1501
+    ]
+  },
+  "motion_trigger": {
+    "enabled": true,
+    "threshold": 25,
+    "min_changed_pixels": 1200,
+    "active_seconds": 2.0,
+    "analysis_width": 360,
+    "idle_sleep_seconds": 0.08
+  },
+  "detection_filter": {
+    "min_width": 70,
+    "min_height": 160,
+    "min_area": 18000,
+    "min_aspect_ratio": 0.22,
+    "max_aspect_ratio": 0.9
+  },
+  "frame_width": null,
+  "frame_height": null,
+  "display_scale": 1.0,
+  "display_max_width": 1280,
+  "display_max_height": 720,
+  "reconnect_delay_seconds": 3.0,
+  "capture_buffer_size": 1,
+  "tracker": {
+    "backend": "sort_kalman",
+    "state_path": "estado_tracker.json",
+    "max_lost_frames": 8,
+    "iou_threshold": 0.3,
+    "min_hits": 1
+  },
+  "counting": {
+    "min_downward_displacement": 35,
+    "max_horizontal_ratio": 1.8,
+    "internal_start_block_margin": 160,
+    "top_zone_y": 878,
+    "entry_line_y": 935,
+    "top_line": [
+      [
+        1034,
+        867
+      ],
+      [
+        1722,
+        890
+      ]
+    ],
+    "entry_line": [
+      [
+        1015,
+        928
+      ],
+      [
+        1737,
+        943
+      ]
+    ],
+    "roi_polygon": [
+      [
+        1011,
+        380
+      ],
+      [
+        1753,
+        398
+      ],
+      [
+        1726,
+        1296
+      ],
+      [
+        1016,
+        1279
+      ]
+    ]
+  },
+  "csv_path": "fluxo_entradas.csv",
+  "save_entry_images": true,
+  "entry_images_dir": "capturas_entradas",
+  "save_full_frame_on_entry": true,
+  "cloud_upload_enabled": false
+}
